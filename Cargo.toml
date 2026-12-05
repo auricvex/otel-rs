@@ -20,6 +20,7 @@ grpc = [
     "opentelemetry-otlp/grpc-tonic",
     "opentelemetry-otlp/tonic",
     "opentelemetry-otlp/tls-roots",
+    "opentelemetry-otlp/tls-ring",
     "dep:tonic",
 ]
 http = [
@@ -29,16 +30,14 @@ http = [
 ]
 
 [dependencies]
-opentelemetry = "0.31.0"
-opentelemetry-appender-tracing = { version = "0.31.1", features = [
-    "experimental_use_tracing_span_context",
-] }
-opentelemetry-otlp = { version = "0.31.0", default-features = false }
-opentelemetry_sdk = { version = "0.31.0", features = ["rt-tokio"] }
+opentelemetry = "0.32.0"
+opentelemetry-appender-tracing = "0.32.0"
+opentelemetry-otlp = { version = "0.32.0", default-features = false }
+opentelemetry_sdk = { version = "0.32.0", features = ["rt-tokio"] }
 data-encoding = "2"
 thiserror = "2"
 tracing = "0.1"
-tracing-opentelemetry = "0.32"
+tracing-opentelemetry = "0.33"
 tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
 tonic = { version = "0.14", features = ["tls-ring", "tls-webpki-roots"], optional = true }
 
