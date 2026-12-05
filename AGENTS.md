@@ -11,10 +11,11 @@ Dual-licensed under MIT and Apache 2.0.
 ## Tech Stack
 
 - **Language**: Rust (edition 2024)
-- **OpenTelemetry SDK**: `opentelemetry` 0.31, `opentelemetry_sdk` 0.31, `opentelemetry-otlp` 0.31
-- **Tracing**: `tracing` 0.1, `tracing-subscriber` 0.3, `tracing-opentelemetry` 0.32
-- **gRPC**: `tonic` 0.14 (optional, `grpc` feature)
+- **OpenTelemetry SDK**: `opentelemetry` 0.32, `opentelemetry_sdk` 0.32, `opentelemetry-otlp` 0.32
+- **Tracing**: `tracing` 0.1, `tracing-subscriber` 0.3, `tracing-opentelemetry` 0.33
+- **gRPC**: `tonic` 0.14 (optional, `grpc` feature). Since otlp 0.32 the `grpc` feature must also enable `opentelemetry-otlp/tls-ring`, otherwise `with_tls_config` is not compiled in.
 - **HTTP**: `reqwest` via `opentelemetry-otlp/reqwest-rustls` (optional, `http` feature)
+- **Logs**: `opentelemetry-appender-tracing` 0.32. Its `experimental_use_tracing_span_context` feature was removed in 0.32; span-context activation for logs now comes from `tracing-opentelemetry`.
 - **Error handling**: `thiserror` 2
 - **Base64**: `data-encoding` 2
 
