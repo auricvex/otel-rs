@@ -1,6 +1,6 @@
 [package]
 name = "otel-rs"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 description = "Modern OpenTelemetry observability helpers for Rust"
 authors = ["Ade M Ramdani <qcynaut@gmail.com>"]
