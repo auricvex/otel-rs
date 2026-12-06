@@ -1,5 +1,7 @@
 # otel-rs
 
+> **Archived.** otel-rs is superseded by [spectro](https://github.com/auricvex/spectro) ([crates.io/crates/spectro](https://crates.io/crates/spectro)), the modern, modular successor — traces, metrics, and logs via OTLP, with a migration guide at [docs/migration-from-otel-rs.md](https://github.com/auricvex/spectro/blob/main/docs/migration-from-otel-rs.md). This repo is kept read-only for existing users; the crate on crates.io is not yanked.
+
 [![CI](https://github.com/auricvex/otel-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/auricvex/otel-rs/actions/workflows/ci.yml)
 [![Crates.io](https://img.shields.io/crates/v/otel-rs.svg)](https://crates.io/crates/otel-rs)
 [![docs.rs](https://img.shields.io/docsrs/otel-rs)](https://docs.rs/otel-rs)
