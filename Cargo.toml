@@ -30,7 +30,7 @@ http = [
 ]
 
 [dependencies]
-opentelemetry = "0.32.0"
+opentelemetry = "0.33.1"
 opentelemetry-appender-tracing = "0.32.0"
 opentelemetry-otlp = { version = "0.32.0", default-features = false }
 opentelemetry_sdk = { version = "0.32.0", features = ["rt-tokio"] }
